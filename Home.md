@@ -3,7 +3,7 @@
 ### Instalación de Java
 Ingresar a la pagina https://www.oracle.com/java/technologies/downloads/
 
-![image](https://github.com/ericroco/Taller0001/assets/103292880/df1fd133-4531-4b5c-b1c3-6f1031404c2a)
+![](![image](https://github.com/ericroco/Taller0001/assets/103292880/df1fd133-4531-4b5c-b1c3-6f1031404c2a))
 
 Descargar el archivo
 
